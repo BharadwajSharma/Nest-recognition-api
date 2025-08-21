@@ -11,10 +11,10 @@ import { resolvers } from "./resolvers";
 const { useServer } = require("graphql-ws/lib/use/ws");
 
 async function start() {
-  // 1) Build executable schema
+  // 1)I have build executable schema
   const schema = makeExecutableSchema({ typeDefs, resolvers });
 
-  // 2) Create Express + HTTP server
+  // 2) then create Express + HTTP server
   const app = express();
   const httpServer = http.createServer(app);
 
@@ -46,8 +46,8 @@ async function start() {
 
   const PORT = 4000;
   httpServer.listen(PORT, () => {
-    console.log(`🚀 HTTP endpoint ready at http://localhost:${PORT}/graphql`);
-    console.log(`🔌 WS endpoint ready at ws://localhost:${PORT}/graphql`);
+    console.log(` HTTP endpoint ready at http://localhost:${PORT}/graphql`);
+    console.log(` WS endpoint ready at ws://localhost:${PORT}/graphql`);
   });
 }
 
